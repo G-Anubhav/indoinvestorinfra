@@ -1,0 +1,255 @@
+.ctaSection {
+  padding: 30px 0 0;
+  min-height: 300px; /* ensure it has height */
+  background-image: url('/images/cta/bg.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+.leftImage,
+.rightImage {
+  flex: 0 0 auto;
+}
+
+.centerContent {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.leftImage img {
+  width: 400px;
+  height: auto;
+}
+
+.rightImage img {
+  width: 280px;
+  height: auto;
+}
+
+.subText {
+  display: inline-block;
+  padding: 4px 12px;
+  color: var(--theme-color);
+  font-weight: 5k00;
+  font-size: 20px;
+  background-color: var(--fade-theme-color);
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.phone {
+  font-size: 36px;
+  color: var(--text-color);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.callButton {
+  background-color: var(--theme-color);
+  border: none;
+  color: white;
+  padding: 14px 32px;
+  font-weight: 600;
+  border-radius: 3px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.callButton:hover {
+  background-color: var(--hover-color);
+}
+
+.outlineButton {
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 14px 32px;
+  font-weight: 600;
+  border-radius: 3px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.outlineButton:hover {
+  background-color: white;
+  color: #06252e;
+}
+
+@media (max-width: 1024px) {
+  .wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .leftImage,
+  .rightImage {
+    order: unset;
+    text-align: center;
+  }
+
+  .leftImage img,
+  .rightImage img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 991px) {
+  .wrapper {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+
+  .leftImage img {
+    width: 180px;
+  }
+
+  .rightImage img {
+    width: 150px;
+  }
+
+  .centerContent {
+    padding: 0 10px;
+  }
+
+  .subText {
+    font-size: 14px;
+    padding: 3px 10px;
+  }
+
+  .phone {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .callButton,
+  .outlineButton {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .buttonGroup {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .leftImage,
+  .rightImage {
+    display: none;
+  }
+
+  .centerContent {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .subText {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .phone {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .callButton,
+  .outlineButton {
+    padding: 10px 20px;
+    font-size: 14px;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}
+
+/* @media (max-width: 768px) {
+  .ctaSection {
+    padding: 40px 0;
+    background-position: center top;
+  }
+
+  .wrapper {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .leftImage,
+  .rightImage {
+    width: 100%;
+    text-align: center;
+  }
+
+  .leftImage img,
+  .rightImage img {
+    max-width: 220px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .centerContent {
+    padding: 0 15px;
+  }
+
+  .subText {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .phone {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .callButton,
+  .outlineButton {
+    padding: 12px 24px;
+    font-size: 15px;
+    width: 100%;
+    max-width: 220px;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+    gap: 12px;
+  }
+} */
