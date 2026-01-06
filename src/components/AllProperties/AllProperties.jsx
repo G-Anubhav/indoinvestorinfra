@@ -44,7 +44,7 @@ const focusData = [
         title: "Flat",
         description: "Modern flats with functional layouts and smart amenities for comfortable urban living.",
         linkText: "Explore Flat",
-        href: "/properties/flat",
+        href: "/properties/flat", 
     },
     {
         icon: simplexIcon,
